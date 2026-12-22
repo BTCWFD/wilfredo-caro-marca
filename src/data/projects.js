@@ -12,12 +12,18 @@ export const projects = [
   {
     id: "virtuadsai",
     section: "projects",
-    href: "https://virtuadsai-ui.vercel.app/",
+    href: "https://virtuadsai.co",
     previewClass: "p-virtuads",
     nameKey: "project_virtuadsai_name",
     descKey: "project_virtuadsai_desc",
     tags: ["#CEO", "#Web3", "#Blockchain"],
-    featured: true
+    featured: true,
+    socials: [
+      { type: "web", label: "virtuadsai.co", href: "https://virtuadsai.co" },
+      { type: "email", label: "partners@virtuadsai.co", href: "mailto:partners@virtuadsai.co" },
+      { type: "linkedin", label: "LinkedIn", href: "https://www.linkedin.com/company/virtuadsai/" },
+      { type: "discord", label: "Discord", href: "https://discord.gg/aQHQKf6Zju" }
+    ]
   },
   {
     id: "orbit",
@@ -60,11 +66,15 @@ export const projects = [
   {
     id: "icc",
     section: "projects",
-    href: "https://github.com/BTCWFD/PROYECT-ICC",
+    href: "https://btcwfd.github.io/PROYECT-ICC/",
     previewClass: "p-icc",
     nameKey: "project_icc_name",
     descKey: "project_icc_desc",
-    tags: ["#WebGL", "#Creative", "#JavaScript"]
+    tags: ["#WebGL", "#Creative", "#JavaScript"],
+    socials: [
+      { type: "web", label: "Live Demo", href: "https://btcwfd.github.io/PROYECT-ICC/" },
+      { type: "github", label: "GitHub", href: "https://github.com/BTCWFD/PROYECT-ICC" }
+    ]
   },
   {
     id: "brave",

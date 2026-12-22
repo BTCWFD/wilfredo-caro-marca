@@ -9,7 +9,7 @@ const aiChat = document.getElementById('ai-chat');
 const knowledgeBase = {
   en: {
     "who": "I am the AI clone of Wilfredo Caro, AI Multi-Agent Systems Architect, CEO at VirtuadsAi, and CTO at Orbit.",
-    "virtuadsai": "VirtuadsAi is a company focused on virtual advertising using AI and Web3 for seamless digital business.",
+    "virtuadsai": "VirtuadsAi (https://virtuadsai.co) is a company focused on virtual advertising using AI and Web3 for seamless digital business. Partnerships & contact: partners@virtuadsai.co.",
     "orbit": "Orbit is a secure, mobile-first interface for cloud development environments where Wilfredo is CTO.",
     "antigravity": "Antigravity Monitor is Wilfredo's flagship product, providing real-time mission control and observability for AI agent swarms.",
     "security": "Wilfredo integrates Post-Quantum Cybersecurity (PQC), using ML-KEM and ML-DSA algorithms to secure agent channels and Web3 transactions.",
@@ -33,7 +33,7 @@ const knowledgeBase = {
     "quien": "Soy el clon de IA de Wilfredo Caro, Arquitecto de Sistemas Multi-Agente de IA, CEO de VirtuadsAi y CTO de Orbit.",
     "quién": "Soy el clon de IA de Wilfredo Caro, Arquitecto de Sistemas Multi-Agente de IA, CEO de VirtuadsAi y CTO de Orbit.",
     "who": "Soy el clon de IA de Wilfredo Caro, Arquitecto de Sistemas Multi-Agente de IA, CEO de VirtuadsAi y CTO de Orbit.",
-    "virtuadsai": "VirtuadsAi es una empresa que elimina la fricción financiera en publicidad virtual mediante IA y Web3.",
+    "virtuadsai": "VirtuadsAi (https://virtuadsai.co) es una empresa que elimina la fricción financiera en publicidad virtual mediante IA y Web3. Alianzas y contacto: partners@virtuadsai.co.",
     "orbit": "Orbit es una interfaz segura e interactiva móvil para entornos de desarrollo en la nube (Cloud IDE).",
     "antigravity": "Antigravity Monitor es el buque insignia de Wilfredo, que ofrece observabilidad en tiempo real para enjambres de agentes de IA.",
     "security": "Wilfredo integra Ciberseguridad Poscuántica (PQC), utilizando algoritmos ML-KEM y ML-DSA para blindar comunicaciones Web3 e IA.",

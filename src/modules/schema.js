@@ -8,7 +8,8 @@ const schemas = {
     "worksFor": [
       {
         "@type": "Organization",
-        "name": "VirtuadsAi"
+        "name": "VirtuadsAi",
+        "url": "https://virtuadsai.co"
       },
       {
         "@type": "Organization",
@@ -29,6 +30,8 @@ const schemas = {
     ],
     "sameAs": [
       "https://www.linkedin.com/in/wilfredo-caro/",
+      "https://www.linkedin.com/company/virtuadsai/",
+      "https://virtuadsai.co",
       "https://x.com/wilfredo_caro",
       "https://github.com/BTCWFD",
       "https://beatlink.live/",
@@ -48,7 +51,8 @@ const schemas = {
     "worksFor": [
       {
         "@type": "Organization",
-        "name": "VirtuadsAi"
+        "name": "VirtuadsAi",
+        "url": "https://virtuadsai.co"
       },
       {
         "@type": "Organization",
@@ -69,6 +73,8 @@ const schemas = {
     ],
     "sameAs": [
       "https://www.linkedin.com/in/wilfredo-caro/",
+      "https://www.linkedin.com/company/virtuadsai/",
+      "https://virtuadsai.co",
       "https://x.com/wilfredo_caro",
       "https://github.com/BTCWFD",
       "https://beatlink.live/",
@@ -88,7 +94,8 @@ const schemas = {
     "worksFor": [
       {
         "@type": "Organization",
-        "name": "VirtuadsAi"
+        "name": "VirtuadsAi",
+        "url": "https://virtuadsai.co"
       },
       {
         "@type": "Organization",
@@ -109,6 +116,8 @@ const schemas = {
     ],
     "sameAs": [
       "https://www.linkedin.com/in/wilfredo-caro/",
+      "https://www.linkedin.com/company/virtuadsai/",
+      "https://virtuadsai.co",
       "https://x.com/wilfredo_caro",
       "https://github.com/BTCWFD",
       "https://beatlink.live/",
@@ -128,7 +137,8 @@ const schemas = {
     "worksFor": [
       {
         "@type": "Organization",
-        "name": "VirtuadsAi"
+        "name": "VirtuadsAi",
+        "url": "https://virtuadsai.co"
       },
       {
         "@type": "Organization",
@@ -149,6 +159,8 @@ const schemas = {
     ],
     "sameAs": [
       "https://www.linkedin.com/in/wilfredo-caro/",
+      "https://www.linkedin.com/company/virtuadsai/",
+      "https://virtuadsai.co",
       "https://x.com/wilfredo_caro",
       "https://github.com/BTCWFD",
       "https://beatlink.live/",
@@ -168,7 +180,8 @@ const schemas = {
     "worksFor": [
       {
         "@type": "Organization",
-        "name": "VirtuadsAi"
+        "name": "VirtuadsAi",
+        "url": "https://virtuadsai.co"
       },
       {
         "@type": "Organization",
@@ -189,6 +202,8 @@ const schemas = {
     ],
     "sameAs": [
       "https://www.linkedin.com/in/wilfredo-caro/",
+      "https://www.linkedin.com/company/virtuadsai/",
+      "https://virtuadsai.co",
       "https://x.com/wilfredo_caro",
       "https://github.com/BTCWFD",
       "https://beatlink.live/",
@@ -208,7 +223,8 @@ const schemas = {
     "worksFor": [
       {
         "@type": "Organization",
-        "name": "VirtuadsAi"
+        "name": "VirtuadsAi",
+        "url": "https://virtuadsai.co"
       },
       {
         "@type": "Organization",
@@ -229,6 +245,8 @@ const schemas = {
     ],
     "sameAs": [
       "https://www.linkedin.com/in/wilfredo-caro/",
+      "https://www.linkedin.com/company/virtuadsai/",
+      "https://virtuadsai.co",
       "https://x.com/wilfredo_caro",
       "https://github.com/BTCWFD",
       "https://beatlink.live/",
@@ -248,7 +266,8 @@ const schemas = {
     "worksFor": [
       {
         "@type": "Organization",
-        "name": "VirtuadsAi"
+        "name": "VirtuadsAi",
+        "url": "https://virtuadsai.co"
       },
       {
         "@type": "Organization",
@@ -269,6 +288,8 @@ const schemas = {
     ],
     "sameAs": [
       "https://www.linkedin.com/in/wilfredo-caro/",
+      "https://www.linkedin.com/company/virtuadsai/",
+      "https://virtuadsai.co",
       "https://x.com/wilfredo_caro",
       "https://github.com/BTCWFD",
       "https://beatlink.live/",
